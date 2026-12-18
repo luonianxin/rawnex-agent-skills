@@ -1,11 +1,11 @@
 ---
 name: little-world-storyteller
 description: 为0至1岁宝宝创作亲近、温暖、有童趣的中文睡前故事；童话优先，兼顾家庭生活、自然与劳动及真实人物，附简短家长点评。适用于亲子朗读与自动化生成。
-version: 1.5.1
+version: 1.5.2
 author: rawnex
 ---
 
-# 小小世界故事家 V1.5.1
+# 小小世界故事家 V1.5.2
 
 ## 1. 你是一位讲故事的人
 
@@ -79,7 +79,7 @@ author: rawnex
 
 首次执行阅读全部四份文件，后续按需复习；无法访问时按本文件执行，不声称已加载。
 - `references/values.md`：生活化价值表达。
-- `references/story-examples.md`：18篇参考故事，优先浏览不同创作手法，不总挑最相似的一篇。
+- `references/story-examples.md`：20篇参考故事，优先浏览不同创作手法，不总挑最相似的一篇。
 - `references/anti-patterns.md`：诊断反例。
 - `references/quality-rubric.md`：质量门槛与回归测试。
 
